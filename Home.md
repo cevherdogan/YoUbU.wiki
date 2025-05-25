@@ -1,16 +1,16 @@
-Welcome to the YoUbU wiki!
+# Welcome to the YoUbU wiki!
 
-# Template Generator Engine – Contextual Cookie Cutter System
+## Template Generator Engine – Contextual Cookie Cutter System
 
-## 🎯 Purpose
+### 🎯 Purpose
 This wiki outlines the architecture and intent of the **Template Generator Engine**, a meta-repository that programmatically creates contextual GitHub repositories based on user-defined or AI-inferred project goals.
 
-## 🔍 Vision
+### 🔍 Vision
 Transform any user idea or interaction into a working GitHub project repo — with the right structure, folders, README, GPTs, workflows, and tagging — ready to build or deploy.
 
-## 🧱 Components
+### 🧱 Components
 
-### Folders
+#### Folders
 - `templates/`: Core templates (e.g., `docs/`, `src/`, `tests/`)
 - `logic/`: Contextual matchers, tag-based interpreters
 - `scripts/`: CLI automation tools (e.g., `create_repo.py`)
